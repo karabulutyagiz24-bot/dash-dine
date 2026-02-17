@@ -1,0 +1,95 @@
+.users-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.users-page h1 {
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  margin-bottom: 1.5rem;
+}
+
+.search-bar input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  background: rgba(0,0,0,0.3);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.users-table {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+th {
+  background: rgba(0,0,0,0.3);
+  color: #4ecdc4;
+  font-weight: 600;
+}
+
+tr:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+tr.banned {
+  background: rgba(255, 71, 87, 0.1);
+}
+
+.status-active {
+  color: #2ed573;
+}
+
+.status-banned {
+  color: #ff4757;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.actions button {
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.btn-view {
+  background: #4ecdc4;
+  color: #fff;
+}
+
+.btn-gold {
+  background: #ffd700;
+  color: #1a1a2e;
+}
+
+.btn-ban {
+  background: #ff4757;
+  color: #fff;
+}
+
+.btn-unban {
+  background: #2ed573;
+  color: #fff;
+}
